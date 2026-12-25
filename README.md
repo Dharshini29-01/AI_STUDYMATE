@@ -25,8 +25,6 @@ AI StudyMate is an AI-powered web application that helps students learn from upl
 - PyMuPDF
 - SQLite
 
-## Project Status
-Planning Phase – First Review.
 
 ## Developed By
 Dharshini P
